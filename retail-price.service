@@ -1,0 +1,22 @@
+[Unit]
+Description=Daqin price administration
+After=network-online.target
+
+[Service]
+User=retail-price
+Group=retail-price
+WorkingDirectory=/opt/retail-price
+EnvironmentFile=/etc/retail-price/service.env
+Environment=HOME=/var/lib/retail-price TZ=Asia/Shanghai
+ExecStart=/usr/bin/python3 -B cloud_price.py
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/retail-price
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

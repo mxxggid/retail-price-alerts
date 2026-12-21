@@ -1,0 +1,7 @@
+[Unit]
+Description=Prepare yesterday price alerts for 08:00
+[Timer]
+OnCalendar=*-*-* 07:55:00 Asia/Shanghai
+AccuracySec=1s
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,13 @@
+inputs/
+*.xlsx
+*.csv
+*.sqlite*
+*.db*
+*.env
+.env*
+*.dpapi
+*.pem
+*.key
+node_modules/
+__pycache__/
+.venv/

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="local" content="__TOKEN__"><title>组织架构中心 · 连锁品牌门店售价异常自动提醒</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script><link rel="stylesheet" href="prices.css"><script defer src="prices.js"></script><script defer src="audit.js"></script></head>
+<body><header><div class="wrap head"><div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#00765e"/><path d="M18 12v6M9 24v-6h18v6" stroke="white" fill="none" stroke-width="2"/><g fill="white"><rect x="14" y="6" width="8" height="8" rx="2"/><rect x="5" y="22" width="8" height="8" rx="2"/><rect x="23" y="22" width="8" height="8" rx="2"/></g></svg>连锁品牌门店售价异常自动提醒<span>运营管理</span></div>
+<nav><button data-nav="prices">商品价格监控</button><button data-nav="audit">自动价格排查</button><button data-nav="stores">门店关系</button><button data-nav="people">员工通讯录</button><button data-nav="area">区域与督导</button><button data-nav="admins">管理员权限</button><button data-nav="settings">数据管理</button></nav><small id="local">●　本地运行</small></div></header>
+<main class="wrap" id="audit" hidden></main><main class="wrap" id="prices" hidden></main><main class="wrap" id="directory"><div class="title"><div><h1 id="title">组织架构中心</h1><small id="stamp">正在读取本地数据…</small></div><div class="actions"><button id="addPerson" hidden>＋ 新增人员</button><button id="export">导出当前列表</button><button class="primary" id="upload">更新表格</button></div></div>
+<div id="metrics"></div>
+<section id="list"><div class="bar"><input type="search" id="q" aria-label="搜索"><select id="area" aria-label="区域"></select><select id="filter" aria-label="筛选"></select><span id="count"></span></div>
+<div class="scroll"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
+<div class="foot"><span id="range"></span><div><button id="prev">上一页</button> <span id="num"></span> <button id="next">下一页</button></div></div></section>
+<div id="settings" hidden></div></main>
+<dialog id="drawer"><div class="dhead"><h2 id="dtitle"></h2><button id="close" aria-label="关闭">✕</button></div><div id="content"></div></dialog>
+<div id="toast" hidden></div>
+</body></html>

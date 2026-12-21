@@ -1,0 +1,21 @@
+[Unit]
+Description=Retail price notifications
+After=network-online.target
+[Service]
+User=retail-price
+Group=retail-price
+WorkingDirectory=/opt/retail-price
+EnvironmentFile=/etc/retail-price/bot.env
+Environment=TZ=Asia/Shanghai
+ExecStart=/usr/bin/node pricebot.mjs
+Restart=on-failure
+RestartPreventExitStatus=2
+RestartSec=15
+UMask=0077
+NoNewPrivileges=true
+ProtectHome=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/retail-price
+[Install]
+WantedBy=multi-user.target

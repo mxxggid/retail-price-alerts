@@ -1,0 +1,26 @@
+#prices .actions{flex-wrap:wrap}
+.pStats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:20px}
+.pStats button{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;text-align:left;white-space:normal;border-radius:12px;padding:18px;color:#445861}
+.pStats strong{grid-row:1 / 3;grid-column:2;font:600 30px Arial;color:#163944}
+.pStats button:nth-child(2) strong{color:#ad5b18}
+.pStats button:nth-child(3) strong{color:var(--green)}
+#pq{width:260px}
+#pCount{margin-left:auto}
+.pScroll{max-height:calc(100vh - 410px);min-height:min(290px,42vh)}
+.pScroll th{position:sticky;top:0;z-index:1}
+.pScroll th,.pScroll td{min-width:0;padding:12px 11px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pScroll td:nth-child(3){min-width:180px;white-space:normal}
+.pScroll :is(th,td):is(:nth-child(7),:nth-child(8),:nth-child(9)){text-align:right}
+.pScroll :is(th,td):last-child{text-align:center}
+.pScroll tr:has(input:checked){background:#f0f9f5}
+#pSource{overflow-wrap:anywhere}
+.priceFields{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.priceFields label:nth-child(4){grid-column:1/-1}
+.priceActions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#pDelete{color:#b24b25;margin-right:auto}
+#limit{font-weight:600;color:var(--green)}
+#priceDiff summary{padding:9px 12px;background:#f4f7f8;border-radius:6px}
+.priceChange{padding:8px 12px;border-bottom:1px solid var(--border)}
+@media(max-width:1140px){header .head{padding-top:10px}header nav{width:100%;order:3;overflow:auto}header nav button{padding:10px 8px}.pStats{grid-template-columns:1fr 1fr;gap:8px}.pStats button{padding:10px}.pStats strong{font-size:23px}.pScroll{max-height:65vh}}
+@media(max-width:560px){.pStats button{display:block}.pStats strong{display:block}.pStats small{font-size:12px}#prices .actions{gap:5px}#prices button{padding:6px 8px}.priceFields{grid-template-columns:1fr}}
+#pBatchDelete:not(:disabled){color:#b33024;border-color:#e2a99f;background:#fff8f6}#confirmDelete,#pBatchDelete:not(:disabled):hover{color:white;border-color:#b33024;background:#b33024}

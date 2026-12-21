@@ -1,0 +1,14 @@
+[Unit]
+Description=Daily price alerts
+After=network-online.target retail-price-bot.service
+Wants=retail-price-bot.service
+[Service]
+Type=oneshot
+User=retail-price
+WorkingDirectory=/opt/retail-price
+EnvironmentFile=/etc/retail-price/service.env
+Environment=HOME=/var/lib/retail-price TZ=Asia/Shanghai
+ExecStart=/usr/bin/python3 -B daily_price.py
+TimeoutStartSec=25min
+UMask=0077
+NoNewPrivileges=true
